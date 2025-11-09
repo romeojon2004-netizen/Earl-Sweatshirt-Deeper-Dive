@@ -1,0 +1,220 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Figtree";
+  }
+
+  body.home {
+    background-image: url("imgs/Earl-Sweatshirt_3-83e4e81c88334822aa00a499ba8e7433.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+
+.top-nav-home {
+    background-color: transparent;
+    padding: 10px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+  }
+  
+  .dropdown-home {
+    position: relative;
+    display: inline-block;
+    text-align: right;
+    background-color: transparent;
+  }
+  
+  .dropbtn-home {
+    background-color: transparent;
+    color: white;
+    padding: 10px 16px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .dropdown-content-home {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 100%;
+    background-color: transparent;
+    min-width: 160px;
+    z-index: 1;
+  }
+  
+  .dropdown-content-home a {
+    color: white;
+    padding: 10px 14px;
+    text-decoration: none;
+    display: block;
+  }
+  
+  .dropdown-content-home a:hover {
+    background-color: rgb(237, 183, 152);
+    color: white;
+  }
+  
+  .dropdown-home:hover .dropdown-content-home {
+    display: block;
+  }
+  
+  .dropdown-home:hover .dropbtn-home {
+    background-color: rgb(237, 183, 152);
+    color: white;
+  }
+
+  .top-nav {
+    background-color: transparent;
+    padding: 10px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+  }
+  
+  .dropdown {
+    position: relative;
+    display: inline-block;
+    text-align: right;
+    background-color: transparent;
+  }
+  
+  .dropbtn {
+    background-color: transparent;
+    color: rgb(237, 183, 152);
+    padding: 10px 16px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 100%;
+    background-color: transparent;
+    min-width: 160px;
+    z-index: 1;
+  }
+  
+  .dropdown-content a {
+    color: rgb(237, 183, 152);
+    padding: 10px 14px;
+    text-decoration: none;
+    display: block;
+  }
+  
+  .dropdown-content a:hover {
+    background-color: rgb(237, 183, 152);
+    color: white;
+  }
+  
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }
+  
+  .dropdown:hover .dropbtn {
+    background-color: rgb(237, 183, 152);
+    color: white;
+  }
+
+  .homePageLogo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: "Figtree";
+    color: white;
+    font-size: 35px;
+    letter-spacing: 1.5px;
+    text-align: center;
+}
+
+.title {
+    align-items: center;
+    font-family: "Figtree";
+    color: rgb(237, 183, 152);
+    font-size: 35px;
+    letter-spacing: 1.5px;
+    text-align: center;
+    padding-top: 2em;
+    padding-bottom: 2em;
+}
+
+.four-columns {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    padding-bottom: 7em;
+  }
+  
+  .column img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+  
+  .column h3 {
+    margin-top: 1rem;
+    font-size: 25px;
+    font-family: "Figtree";
+    color: rgb(237, 183, 152);
+  }
+  
+  .column p {
+    font-size: 0.95rem;
+    line-height: 1.4;
+    color: black;
+  }
+
+  .image-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    max-width: 1200px;
+    margin: 3rem auto;
+    padding: 0 1rem;
+    padding-bottom: 2em;
+  }
+  
+  .image-item {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: 8px;
+  }
+  
+  .image-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* crops images to fill space evenly */
+    display: block;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .image-item img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+  }
+
+.footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 13px;
+    color: black;
+    background: transparent;
+    padding: .5rem;
+    line-height: 1px;
+}
